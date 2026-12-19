@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # Dockerfiles — project context
 
 Docker files and build workflows that are cross-cutting for the Cratis
