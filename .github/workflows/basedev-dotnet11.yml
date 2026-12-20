@@ -89,6 +89,7 @@ jobs:
           file: ./BaseDevelopmentDotNet11/Dockerfile
           platforms: linux/amd64,linux/arm64
           push: true
+          provenance: false
           tags: |
             cratis/base:${{ needs.release.outputs.version }}-dotnet11
             cratis/base:dotnet11
@@ -104,6 +105,7 @@ jobs:
           file: ./BaseDevelopmentDotNet11/MongoDB/Dockerfile
           platforms: linux/amd64,linux/arm64
           push: true
+          provenance: false
           tags: |
             cratis/base-mongodb:${{ needs.release.outputs.version }}-dotnet11
             cratis/base-mongodb:dotnet11

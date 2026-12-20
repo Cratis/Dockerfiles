@@ -92,6 +92,7 @@ jobs:
           file: ./MongoDB/Dockerfile
           platforms: linux/amd64,linux/arm64
           push: true
+          provenance: false
           tags: |
             cratis/mongodb:${{ needs.release.outputs.version }}
             cratis/mongodb:latest
